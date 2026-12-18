@@ -1,5 +1,7 @@
 # DYB Segment Driver 1
 
+*2026-09-27 - 2026-12-01*
+
 Battery-powered segment display driver for the DYB series with an 8-bit input, CR2032 battery holder and 1V8 logic rail.
 
 ## IC List
@@ -9,6 +11,10 @@ Battery-powered segment display driver for the DYB series with an 8-bit input, C
 - 22x SN74AUP2G08 (dual AND gate)
 - 4x dual Schmitt inverter
 - RT9078 (1V8 LDO)
+
+## Related repositories
+
+- [Galacs/dyb-keypad-1](https://github.com/Galacs/dyb-keypad-1) (related DYB board)
 
 ## Top preview
 
